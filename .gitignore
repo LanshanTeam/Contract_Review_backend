@@ -33,3 +33,19 @@ __pycache__/
 
 *.tar
 graph.md
+
+# 架构边界说明文档
+src/**/BOUNDARY.md
+
+.hf-cache/*
+.hf-cache
+.uv-cache
+.uv-cache/*
+
+frontend_example.html
+.DS_Store
+
+AGENTS.md
+PLANS.md
+docs
+docs/*
